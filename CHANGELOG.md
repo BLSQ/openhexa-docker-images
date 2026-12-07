@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.19.1](https://github.com/BLSQ/openhexa-docker-images/compare/1.19.0...1.19.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* remove "Copy Shareable Link" from JupyterLab (HEXA-1248) ([#178](https://github.com/BLSQ/openhexa-docker-images/issues/178)) ([90b79f3](https://github.com/BLSQ/openhexa-docker-images/commit/90b79f3c9d6e690c2dc787317138d80ea42034b7))
+
 ## [1.19.0](https://github.com/BLSQ/openhexa-docker-images/compare/1.18.3...1.19.0) (2026-11-09)
 
 
