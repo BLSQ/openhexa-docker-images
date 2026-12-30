@@ -10,6 +10,9 @@ USER root
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
   --mount=type=cache,target=/var/lib/apt,sharing=locked \
   apt-get update && \
+  # The pinned base image lags behind Ubuntu's security updates (e.g. glibc, CVE-2026-136270).
+  # The base image modifies some config files (e.g. /etc/sudoers): keep them, as dpkg's prompt would fail the build.
+  DEBIAN_FRONTEND=noninteractive apt-get -o Dpkg::Options::=--force-confold upgrade -y && \
   # FUSE Amazon S3
   apt-get install -y s3fs fuse3 libfuse3-dev \
   # Fuse requirements
