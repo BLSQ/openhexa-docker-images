@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.19.1](https://github.com/BLSQ/openhexa-docker-images/compare/1.19.0...1.19.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* install Ubuntu security updates in the base image (CVE-2026-136270) ([#185](https://github.com/BLSQ/openhexa-docker-images/issues/185)) ([ce97381](https://github.com/BLSQ/openhexa-docker-images/commit/ce97381890c28b3b60daf0f008a0c69a6f768e53))
+* remove "Copy Shareable Link" from JupyterLab (HEXA-1248) ([#178](https://github.com/BLSQ/openhexa-docker-images/issues/178)) ([90b79f3](https://github.com/BLSQ/openhexa-docker-images/commit/90b79f3c9d6e690c2dc787317138d80ea42034b7))
+
 ## [1.19.0](https://github.com/BLSQ/openhexa-docker-images/compare/1.18.3...1.19.0) (2026-11-09)
 
 
